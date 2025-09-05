@@ -1,0 +1,35 @@
+body {
+    background-color: #3d3939;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 22px;
+}
+td {
+    vertical-align: text-top;
+}
+ul {
+    list-style-type: none;
+}
+li::before {
+    content: "- ";
+}
+a {
+    text-decoration: none;
+    color: aliceblue;
+}
+div {
+    color: #413f3f;
+    height: 100%;
+    height: 100%;
+    padding: 20px 10px 20px 40px;
+    margin: 10px;
+    border: 1px solid #787676;
+    background-color: #b6eb8a;
+    border-radius: 15px;
+    border: solid 2px #797575;
+    border-radius: 15px 0px 15px 0px;
+    box-shadow: 2px 2px 5px #c0c2c3;
+}
+h2 {
+    font-style: italic;
+    text-decoration: underline;
+}
